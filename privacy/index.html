@@ -143,9 +143,23 @@
 
         <h3>SutraMala (iOS &mdash; <code>com.cmanikandan.sutramala</code>)</h3>
         <ul>
-          <li><strong>Permissions:</strong> Optional local notification permission (<code>UNUserNotificationCenter</code>) solely if you turn on daily practice reminders.</li>
+          <li>
+            <strong>Permissions:</strong> Optional local notification permission
+            (<code>UNUserNotificationCenter</code>) solely if you turn on daily practice reminders;
+            optional <strong>When In Use</strong> approximate location permission
+            (<code>NSLocationWhenInUseUsageDescription</code>) solely if you tap
+            <em>Use Current Location</em> to calculate local sunrise, sunset, Rahukalam, and daily
+            cultural timings. Coordinates are processed strictly on-device and are never transmitted
+            to developer servers or shared. You may also pick any city offline with zero location
+            permission.
+          </li>
+          <li>
+            <strong>Local Family Temple / Archana Card:</strong> Any family names, Gotra, Nakshatra,
+            Pada, or Rashi notes you save for temple archana are stored strictly on-device via
+            SwiftData and leave your phone only when you explicitly tap Share or Copy.
+          </li>
           <li><strong>Purchases:</strong> Optional one-time Lifetime Pro unlock is handled by Apple via StoreKit 2.</li>
-          <li><strong>Content note:</strong> Contains no astrology, rashifal, or fortune-telling features.</li>
+          <li><strong>Content note:</strong> Contains strictly solar timekeeping, cultural festival/dietary reference, and philosophical study—no astrology, rashifal, or fortune-telling.</li>
         </ul>
       </section>
 
