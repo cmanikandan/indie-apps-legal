@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Privacy Policy for ClearCTC, DoseCalm, SutraMala, and other offline indie mobile apps by Manikandan Chandrasekaran." />
+    <title>Privacy Policy — Indie Apps by Manikandan Chandrasekaran</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">Indie Apps Legal</a>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="./" aria-current="page">Privacy Policy</a></li>
+            <li><a href="../support">Support &amp; FAQ</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="hero">
+        <span class="eyebrow">Data Not Collected</span>
+        <h1>Privacy Policy</h1>
+        <p class="lead">
+          This Privacy Policy applies to <strong>ClearCTC</strong> (iOS),
+          <strong>DoseCalm</strong> (Android), <strong>SutraMala</strong> (iOS), and future
+          offline mobile applications published by <strong>Manikandan Chandrasekaran</strong>.
+        </p>
+        <p class="meta-line">Effective date: December 19, 2026 &bull; Last updated: December 19, 2026</p>
+      </section>
+
+      <div class="callout">
+        <p>
+          <strong>Short version:</strong> Our apps work 100% offline. We do <strong>not</strong>
+          collect, store, transmit, sell, or share any personal data. There are no accounts, no
+          logins, no ads, and no analytics or tracking SDKs.
+        </p>
+      </div>
+
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Data Collection Summary</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Category</th>
+                <th scope="col">Collected?</th>
+                <th scope="col">Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Personal identifiers (name, email, phone)</td>
+                <td><strong>No</strong></td>
+                <td>No account creation, OTP, or sign-in is ever requested.</td>
+              </tr>
+              <tr>
+                <td>Financial, health, or journal entries</td>
+                <td><strong>No</strong></td>
+                <td>Stored locally on your device only; never uploaded to developer servers.</td>
+              </tr>
+              <tr>
+                <td>Analytics, diagnostics, or crash SDKs</td>
+                <td><strong>No</strong></td>
+                <td>No third-party analytics, telemetry, or advertising SDKs are included.</td>
+              </tr>
+              <tr>
+                <td>Cross-app tracking &amp; ads</td>
+                <td><strong>No</strong></td>
+                <td><code>NSPrivacyTracking: false</code>; zero ad networks or tracking identifiers.</td>
+              </tr>
+              <tr>
+                <td>In-app purchases (iOS optional Pro)</td>
+                <td><strong>Apple only</strong></td>
+                <td>Processed directly by Apple StoreKit 2; we never see your payment details.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="meta-line">
+          Aligned with Apple App Store Privacy Nutrition Label (&ldquo;Data Not Collected&rdquo;),
+          Google Play Data Safety (&ldquo;No data collected / No data shared&rdquo;), and India&rsquo;s
+          Digital Personal Data Protection (DPDP) Act, 2023 &amp; DPDP Rules, 2025.
+        </p>
+      </section>
+
+      <section aria-labelledby="local-storage-heading">
+        <h2 id="local-storage-heading">1. Local-Only Storage</h2>
+        <p>
+          All information you enter—such as salary comparisons, medication schedules, vitals logs,
+          bookmarks, preferences, and daily reflections—is saved strictly on your own device using
+          platform-native storage (SwiftData / <code>UserDefaults</code> on iOS; Room / Jetpack
+          DataStore on Android). We operate no backend servers and have no access to your data.
+        </p>
+      </section>
+
+      <section aria-labelledby="app-details-heading">
+        <h2 id="app-details-heading">2. App-Specific Permissions &amp; Disclaimers</h2>
+
+        <h3>ClearCTC (iOS &mdash; <code>com.cmanikandan.clearctc</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Zero sensitive device permissions required.</li>
+          <li><strong>Purchases:</strong> Optional one-time Pro unlock is handled by Apple via StoreKit 2.</li>
+          <li><strong>Disclaimer:</strong> For educational and estimation purposes only. Not tax, legal, or financial advice.</li>
+        </ul>
+
+        <h3>DoseCalm (Android &mdash; <code>com.cmanikandan.dosecalm</code>)</h3>
+        <ul>
+          <li>
+            <strong>Permissions:</strong> Uses only <code>POST_NOTIFICATIONS</code>,
+            <code>SCHEDULE_EXACT_ALARM</code> (with automatic <code>WorkManager</code> inexact fallback
+            when unavailable), and <code>RECEIVE_BOOT_COMPLETED</code> so your local reminders keep working
+            after device restarts. Optional medicine-strip photos use the system Android Photo Picker
+            (<code>PickVisualMedia</code>).
+          </li>
+          <li>
+            <strong>No restricted permissions:</strong> Does <strong>not</strong> request
+            <code>INTERNET</code>, <code>READ_SMS</code>, <code>RECEIVE_SMS</code>,
+            <code>READ_CALL_LOG</code>, <code>USE_EXACT_ALARM</code>, <code>READ_MEDIA_IMAGES</code>,
+            or location permissions.
+          </li>
+          <li>
+            <strong>Backups:</strong> Android Auto Backup is disabled
+            (<code>android:allowBackup="false"</code>) with strict <code>data_extraction_rules.xml</code>
+            exclusions so sensitive health logs remain only on your phone.
+          </li>
+          <li>
+            <strong>ABHA Quick-Card:</strong> If you store a 14-digit ABHA number or card note, it is
+            saved strictly offline on your device. DoseCalm is not connected to NHA or ABDM.
+          </li>
+          <li>
+            <strong>Medical disclaimer:</strong> DoseCalm is a personal reminder and notebook, not a
+            medical device. Always consult a doctor before making medical decisions.
+          </li>
+        </ul>
+
+        <h3>SutraMala (iOS &mdash; <code>com.cmanikandan.sutramala</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Optional local notification permission (<code>UNUserNotificationCenter</code>) solely if you turn on daily practice reminders.</li>
+          <li><strong>Purchases:</strong> Optional one-time Lifetime Pro unlock is handled by Apple via StoreKit 2.</li>
+          <li><strong>Content note:</strong> Contains no astrology, rashifal, or fortune-telling features.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sharing-heading">
+        <h2 id="sharing-heading">3. Sharing, Exports &amp; Deleting Your Data</h2>
+        <ul>
+          <li>
+            <strong>User-initiated sharing:</strong> When you tap a Share or Export button (such as
+            sharing a summary card, WhatsApp message, or 30-day PDF report), your device&rsquo;s native
+            share sheet sends the file only to the app or contact you explicitly choose.
+          </li>
+          <li>
+            <strong>Deleting your data:</strong> Because all data lives locally on your device, you
+            can delete individual entries inside each app or remove all app data permanently by
+            uninstalling the app (or clearing app storage in device settings).
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="children-heading">
+        <h2 id="children-heading">4. Children&rsquo;s Privacy</h2>
+        <p>
+          Because our apps collect zero personal data, display zero ads, and perform zero behavioral
+          tracking, no personal information from children or adults is gathered or processed on any
+          server.
+        </p>
+      </section>
+
+      <section aria-labelledby="changes-heading">
+        <h2 id="changes-heading">5. Changes to This Policy</h2>
+        <p>
+          If an app adds an optional feature that changes how data is handled, this page and the
+          effective date above will be updated before the updated app version ships.
+        </p>
+      </section>
+
+      <section aria-labelledby="contact-heading">
+        <h2 id="contact-heading">6. Contact</h2>
+        <p>
+          Questions about this Privacy Policy? Email
+          <a href="mailto:mani.chandra@gmail.com">mani.chandra@gmail.com</a> or open an issue on
+          <a href="https://github.com/cmanikandan/indie-apps-legal/issues">GitHub Issues</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; 2026 Manikandan Chandrasekaran</span>
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="./">Privacy Policy</a>
+          <a href="../support">Support</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
