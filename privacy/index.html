@@ -29,11 +29,11 @@
         <span class="eyebrow">Data Not Collected</span>
         <h1>Privacy Policy</h1>
         <p class="lead">
-          This Privacy Policy applies to <strong>ClearCTC</strong> (iOS),
-          <strong>DoseCalm</strong> (Android), <strong>SutraMala</strong> (iOS), and future
+          This Privacy Policy applies to <strong>ClearCTC</strong> (iOS &amp; Android),
+          <strong>DoseCalm</strong> (Android), <strong>SutraMala</strong> (iOS &amp; Android), and future
           offline mobile applications published by <strong>Manikandan Chandrasekaran</strong>.
         </p>
-        <p class="meta-line">Effective date: December 19, 2026 &bull; Last updated: December 19, 2026</p>
+        <p class="meta-line">Effective date: December 19, 2026 &bull; Last updated: December 20, 2026</p>
       </section>
 
       <div class="callout">
@@ -104,10 +104,10 @@
       <section aria-labelledby="app-details-heading">
         <h2 id="app-details-heading">2. App-Specific Permissions &amp; Disclaimers</h2>
 
-        <h3>ClearCTC (iOS &mdash; <code>com.cmanikandan.clearctc</code>)</h3>
+        <h3>ClearCTC (iOS &amp; Android &mdash; <code>com.cmanikandan.clearctc</code>)</h3>
         <ul>
-          <li><strong>Permissions:</strong> Zero sensitive device permissions required.</li>
-          <li><strong>Purchases:</strong> Optional one-time Pro unlock is handled by Apple via StoreKit 2.</li>
+          <li><strong>Permissions:</strong> Zero device permissions required (no <code>INTERNET</code>, SMS, storage, or location permissions). Android Auto Backup is disabled (<code>android:allowBackup="false"</code>).</li>
+          <li><strong>Purchases:</strong> Free on Android; optional one-time Pro unlock on iOS handled by Apple via StoreKit 2.</li>
           <li><strong>Disclaimer:</strong> For educational and estimation purposes only. Not tax, legal, or financial advice.</li>
         </ul>
 
@@ -141,24 +141,29 @@
           </li>
         </ul>
 
-        <h3>SutraMala (iOS &mdash; <code>com.cmanikandan.sutramala</code>)</h3>
+        <h3>SutraMala (iOS &amp; Android &mdash; <code>com.cmanikandan.sutramala</code>)</h3>
         <ul>
           <li>
             <strong>Permissions:</strong> Optional local notification permission
-            (<code>UNUserNotificationCenter</code>) solely if you turn on daily practice reminders;
-            optional <strong>When In Use</strong> approximate location permission
-            (<code>NSLocationWhenInUseUsageDescription</code>) solely if you tap
-            <em>Use Current Location</em> to calculate local sunrise, sunset, Rahukalam, and daily
-            cultural timings. Coordinates are processed strictly on-device and are never transmitted
-            to developer servers or shared. You may also pick any city offline with zero location
-            permission.
+            (<code>UNUserNotificationCenter</code> on iOS; <code>POST_NOTIFICATIONS</code>,
+            <code>SCHEDULE_EXACT_ALARM</code> with <code>WorkManager</code> fallback, and
+            <code>RECEIVE_BOOT_COMPLETED</code> on Android) solely if you turn on daily practice
+            reminders; optional approximate location permission
+            (<code>NSLocationWhenInUseUsageDescription</code> on iOS;
+            <code>ACCESS_COARSE_LOCATION</code> on Android — never fine GPS or <code>INTERNET</code>)
+            solely if you tap <em>Use Current Location</em> to calculate local sunrise, sunset,
+            Rahukalam, and daily cultural timings. Coordinates are processed strictly on-device and
+            are never transmitted to developer servers or shared. You may also pick any of 26 cities
+            offline with zero location permission. Android Auto Backup is disabled
+            (<code>android:allowBackup="false"</code>).
           </li>
           <li>
             <strong>Local Family Temple / Archana Card:</strong> Any family names, Gotra, Nakshatra,
-            Pada, or Rashi notes you save for temple archana are stored strictly on-device via
-            SwiftData and leave your phone only when you explicitly tap Share or Copy.
+            Pada, or Rashi notes you save for temple archana are stored strictly on-device
+            (SwiftData on iOS; Room on Android) and leave your phone only when you explicitly tap
+            Share or Copy.
           </li>
-          <li><strong>Purchases:</strong> Optional one-time Lifetime Pro unlock is handled by Apple via StoreKit 2.</li>
+          <li><strong>Purchases:</strong> Free on Android; optional one-time Lifetime Pro unlock on iOS handled by Apple via StoreKit 2.</li>
           <li><strong>Content note:</strong> Contains strictly solar timekeeping, cultural festival/dietary reference, and philosophical study—no astrology, rashifal, or fortune-telling.</li>
         </ul>
       </section>
