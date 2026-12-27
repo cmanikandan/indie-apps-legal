@@ -133,10 +133,16 @@
 
         <h3>SutraMala (iOS &amp; Android &mdash; <code>com.cmanikandan.sutramala</code>)</h3>
         <ul>
-          <li><strong>Permissions (iOS):</strong> Optional local notification permission (<code>UNUserNotificationCenter</code>) solely if you turn on daily practice reminders. SutraMala iOS requests <strong>zero</strong> location, camera, microphone, or contact permissions.</li>
-          <li><strong>Local Journal &amp; Custom Mantras:</strong> Saved strictly on-device via SwiftData (iOS) / Room (Android) and leave your device only when you explicitly tap Share.</li>
+          <li><strong>Permissions (iOS):</strong>
+            <ul>
+              <li><em>Optional Location When In Use</em> (<code>NSLocationWhenInUseUsageDescription</code>): Requested <strong>only</strong> if you open the Calendar city picker and tap <em>Use Current Location</em>. Approximate coordinates (3 km accuracy) are used strictly on-device for offline NOAA sunrise, sunset, Rahukalam, and Muhurta calculations and matched offline against built-in city presets—never transmitted to any server. You can also choose from 26 offline cities with zero location permission.</li>
+              <li><em>Optional Custom Backdrop Photo</em>: Uses the system SwiftUI <code>PhotosPicker</code> (zero Photo Library permission required) and stores your chosen photo privately on-device with backup exclusion enabled.</li>
+              <li><em>Optional Local Notifications</em> (<code>UNUserNotificationCenter</code>): Used solely if you opt into daily Japa, solar timing, veg-day, or Ekadashi/festival reminders.</li>
+            </ul>
+          </li>
+          <li><strong>Local Journal, Temple Card &amp; Custom Mantras:</strong> Saved strictly on-device via SwiftData (iOS) / Room (Android) and leave your device only when you explicitly tap Copy or Share.</li>
           <li><strong>Purchases:</strong> Free download with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.sutramala.pro</code>) handled by Apple StoreKit 2.</li>
-          <li><strong>Content note:</strong> Contains strictly philosophical study, Japa Mala practice, and cultural festival reference—no astrology, rashifal, or fortune-telling.</li>
+          <li><strong>Content note:</strong> Contains strictly philosophical study, Japa Mala practice, astronomical solar timekeeping, and cultural festival reference—no astrology, rashifal, or fortune-telling.</li>
         </ul>
 
         <h3>SubZero (iOS &mdash; <code>com.cmanikandan.subzero</code>)</h3>
@@ -147,7 +153,7 @@
               <li><em>Optional Local Notifications</em> (<code>UNUserNotificationCenter</code>): Used solely for on-device renewal and free-trial Kill Switch reminders if enabled.</li>
             </ul>
           </li>
-          <li><strong>Purchases:</strong> Free download (up to 5 active bills/subscriptions) with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.subzero.pro</code>) and optional indie tips handled by Apple StoreKit 2.</li>
+          <li><strong>Purchases:</strong> Free download (up to 10 active bills/subscriptions) with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.subzero.pro</code>) and optional indie tips handled by Apple StoreKit 2.</li>
           <li><strong>Disclaimer:</strong> Personal offline bill &amp; subscription organizer only—not a bank, payment processor, UPI mandate manager, or financial/investment advisor. Cancel renewals directly with your provider or bank.</li>
         </ul>
 
