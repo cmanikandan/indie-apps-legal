@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Privacy Policy for ClearCTC, DoseCalm, SutraMala, and other offline indie mobile apps by Manikandan Chandrasekaran." />
+    <meta name="description" content="Privacy Policy for ClearCTC, DoseCalm, SutraMala, SubZero, RoleFit, NestLedger, ByteWise, Raid!, YearPact, and Kowdi by Manikandan Chandrasekaran." />
     <title>Privacy Policy — Indie Apps by Manikandan Chandrasekaran</title>
     <link rel="stylesheet" href="../assets/style.css" />
   </head>
@@ -30,17 +30,21 @@
         <h1>Privacy Policy</h1>
         <p class="lead">
           This Privacy Policy applies to <strong>ClearCTC</strong> (iOS &amp; Android),
-          <strong>DoseCalm</strong> (Android), <strong>SutraMala</strong> (iOS &amp; Android), and future
-          offline mobile applications published by <strong>Manikandan Chandrasekaran</strong>.
+          <strong>DoseCalm</strong> (Android), <strong>SutraMala</strong> (iOS &amp; Android),
+          <strong>SubZero</strong> (iOS), <strong>RoleFit</strong> (iOS),
+          <strong>NestLedger</strong> (iOS &amp; Android), <strong>ByteWise</strong> (iOS &amp; Android),
+          <strong>Raid!</strong> (iOS &amp; Android), <strong>YearPact</strong> (iOS),
+          <strong>Kowdi</strong> (Android), and future offline mobile applications published by
+          <strong>Manikandan Chandrasekaran</strong>.
         </p>
-        <p class="meta-line">Effective date: December 19, 2026 &bull; Last updated: December 21, 2026</p>
+        <p class="meta-line">Effective date: December 19, 2026 &bull; Last updated: December 27, 2026</p>
       </section>
 
       <div class="callout">
         <p>
           <strong>Short version:</strong> Our apps work 100% offline. We do <strong>not</strong>
           collect, store, transmit, sell, or share any personal data. There are no accounts, no
-          logins, no ads, and no analytics or tracking SDKs.
+          logins, no ads, no third-party AI cloud uploads, and no analytics or tracking SDKs.
         </p>
       </div>
 
@@ -62,9 +66,14 @@
                 <td>No account creation, OTP, or sign-in is ever requested.</td>
               </tr>
               <tr>
-                <td>Financial, health, or journal entries</td>
+                <td>Financial, resume, health, habit, or journal entries</td>
                 <td><strong>No</strong></td>
                 <td>Stored locally on your device only; never uploaded to developer servers.</td>
+              </tr>
+              <tr>
+                <td>Third-party AI or cloud LLM uploads</td>
+                <td><strong>No</strong></td>
+                <td>Any optional AI features run strictly on-device via Apple Foundation Models (iOS 26+).</td>
               </tr>
               <tr>
                 <td>Analytics, diagnostics, or crash SDKs</td>
@@ -77,27 +86,29 @@
                 <td><code>NSPrivacyTracking: false</code>; zero ad networks or tracking identifiers.</td>
               </tr>
               <tr>
-                <td>In-app purchases (iOS optional Pro)</td>
-                <td><strong>Apple only</strong></td>
-                <td>Processed directly by Apple StoreKit 2; we never see your payment details.</td>
+                <td>In-app purchases (optional one-time Pro / Tips)</td>
+                <td><strong>Store only</strong></td>
+                <td>Processed directly by Apple StoreKit 2 (or Google Play Billing); we never see your payment details.</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p class="meta-line">
           Aligned with Apple App Store Privacy Nutrition Label (&ldquo;Data Not Collected&rdquo;),
-          Google Play Data Safety (&ldquo;No data collected / No data shared&rdquo;), and India&rsquo;s
-          Digital Personal Data Protection (DPDP) Act, 2023 &amp; DPDP Rules, 2025.
+          Google Play Data Safety (&ldquo;No data collected / No data shared&rdquo;), India&rsquo;s
+          Digital Personal Data Protection (DPDP) Act, 2023 &amp; DPDP Rules, 2025, GDPR/UK GDPR,
+          CCPA, PIPL, and UAE/Saudi PDPL.
         </p>
       </section>
 
       <section aria-labelledby="local-storage-heading">
         <h2 id="local-storage-heading">1. Local-Only Storage</h2>
         <p>
-          All information you enter—such as salary comparisons, medication schedules, vitals logs,
-          bookmarks, preferences, and daily reflections—is saved strictly on your own device using
-          platform-native storage (SwiftData / <code>UserDefaults</code> on iOS; Room / Jetpack
-          DataStore on Android). We operate no backend servers and have no access to your data.
+          All information you enter—such as salary comparisons, bill lists, resumes, family asset
+          records, resolutions, medication schedules, bookmarks, preferences, and daily
+          reflections—is saved strictly on your own device using platform-native storage (SwiftData /
+          <code>UserDefaults</code> on iOS; Room / Jetpack DataStore on Android). We operate no
+          backend servers and have no access to your data.
         </p>
       </section>
 
@@ -107,65 +118,83 @@
         <h3>ClearCTC (iOS &amp; Android &mdash; <code>com.cmanikandan.clearctc</code>)</h3>
         <ul>
           <li><strong>Permissions:</strong> Zero device permissions required (no <code>INTERNET</code>, SMS, storage, or location permissions). Android Auto Backup is disabled (<code>android:allowBackup="false"</code>).</li>
-          <li><strong>Optional Offer Letter &amp; Payslip Import:</strong> Uses the system file picker or photo picker with 100% on-device OCR (Apple PDFKit, Vision &amp; optional on-device FoundationModels on iOS; Android PdfRenderer &amp; bundled offline ML Kit OCR on Android). Imported PDFs, passwords, and screenshots stay strictly in memory and are discarded immediately after review—never uploaded or saved.</li>
+          <li><strong>Optional Offer Letter &amp; Payslip Import:</strong> Uses the system file picker or photo picker with 100% on-device OCR (Apple PDFKit, Vision &amp; optional on-device FoundationModels on iOS; Android PdfRenderer &amp; bundled offline ML Kit OCR on Android). Imported PDFs and screenshots stay strictly on-device—never uploaded.</li>
           <li><strong>Purchases:</strong> Free on Android; optional one-time Pro unlock on iOS handled by Apple via StoreKit 2.</li>
           <li><strong>Disclaimer:</strong> For educational and estimation purposes only. Not tax, legal, or financial advice.</li>
         </ul>
 
         <h3>DoseCalm (Android &mdash; <code>com.cmanikandan.dosecalm</code>)</h3>
         <ul>
-          <li>
-            <strong>Permissions:</strong> Uses only <code>POST_NOTIFICATIONS</code>,
-            <code>SCHEDULE_EXACT_ALARM</code> (with automatic <code>WorkManager</code> inexact fallback
-            when unavailable), and <code>RECEIVE_BOOT_COMPLETED</code> so your local reminders keep working
-            after device restarts. Optional medicine-strip photos use the system Android Photo Picker
-            (<code>PickVisualMedia</code>).
-          </li>
-          <li>
-            <strong>No restricted permissions:</strong> Does <strong>not</strong> request
-            <code>INTERNET</code>, <code>READ_SMS</code>, <code>RECEIVE_SMS</code>,
-            <code>READ_CALL_LOG</code>, <code>USE_EXACT_ALARM</code>, <code>READ_MEDIA_IMAGES</code>,
-            or location permissions.
-          </li>
-          <li>
-            <strong>Backups:</strong> Android Auto Backup is disabled
-            (<code>android:allowBackup="false"</code>) with strict <code>data_extraction_rules.xml</code>
-            exclusions so sensitive health logs remain only on your phone.
-          </li>
-          <li>
-            <strong>ABHA Quick-Card:</strong> If you store a 14-digit ABHA number or card note, it is
-            saved strictly offline on your device. DoseCalm is not connected to NHA or ABDM.
-          </li>
-          <li>
-            <strong>Medical disclaimer:</strong> DoseCalm is a personal reminder and notebook, not a
-            medical device. Always consult a doctor before making medical decisions.
-          </li>
+          <li><strong>Permissions:</strong> Uses only <code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code> (with automatic <code>WorkManager</code> fallback), and <code>RECEIVE_BOOT_COMPLETED</code> so local reminders persist across restarts. Optional medicine-strip photos use the Android Photo Picker (<code>PickVisualMedia</code>).</li>
+          <li><strong>No restricted permissions:</strong> Does <strong>not</strong> request <code>INTERNET</code>, SMS, call log, or location permissions. Android Auto Backup is disabled (<code>android:allowBackup="false"</code>).</li>
+          <li><strong>ABHA Quick-Card:</strong> Stored strictly offline on your device. DoseCalm is not connected to NHA or ABDM.</li>
+          <li><strong>Medical disclaimer:</strong> Personal reminder and notebook only—not a medical device. Always consult a doctor before making medical decisions.</li>
         </ul>
 
         <h3>SutraMala (iOS &amp; Android &mdash; <code>com.cmanikandan.sutramala</code>)</h3>
         <ul>
-          <li>
-            <strong>Permissions:</strong> Optional local notification permission
-            (<code>UNUserNotificationCenter</code> on iOS; <code>POST_NOTIFICATIONS</code>,
-            <code>SCHEDULE_EXACT_ALARM</code> with <code>WorkManager</code> fallback, and
-            <code>RECEIVE_BOOT_COMPLETED</code> on Android) solely if you turn on daily practice
-            reminders; optional approximate location permission
-            (<code>NSLocationWhenInUseUsageDescription</code> on iOS;
-            <code>ACCESS_COARSE_LOCATION</code> on Android — never fine GPS or <code>INTERNET</code>)
-            solely if you tap <em>Use Current Location</em> to calculate local sunrise, sunset,
-            Rahukalam, and daily cultural timings. Coordinates are processed strictly on-device and
-            are never transmitted to developer servers or shared. You may also pick any of 26 cities
-            offline with zero location permission. Android Auto Backup is disabled
-            (<code>android:allowBackup="false"</code>).
+          <li><strong>Permissions (iOS):</strong> Optional local notification permission (<code>UNUserNotificationCenter</code>) solely if you turn on daily practice reminders. SutraMala iOS requests <strong>zero</strong> location, camera, microphone, or contact permissions.</li>
+          <li><strong>Local Journal &amp; Custom Mantras:</strong> Saved strictly on-device via SwiftData (iOS) / Room (Android) and leave your device only when you explicitly tap Share.</li>
+          <li><strong>Purchases:</strong> Free download with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.sutramala.pro</code>) handled by Apple StoreKit 2.</li>
+          <li><strong>Content note:</strong> Contains strictly philosophical study, Japa Mala practice, and cultural festival reference—no astrology, rashifal, or fortune-telling.</li>
+        </ul>
+
+        <h3>SubZero (iOS &mdash; <code>com.cmanikandan.subzero</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong>
+            <ul>
+              <li><em>Optional Location When In Use</em> (<code>NSLocationWhenInUseUsageDescription</code>): Requested <strong>only</strong> when you explicitly tap <em>Detect My City</em> to match your nearest city/metro preset (such as local electricity, water, gas, metro, and commute bills). Coordinates are matched strictly on-device against an offline city catalog and are never logged, stored on a server, or transmitted to any third party. You can also select any city or type your town manually with zero location permission.</li>
+              <li><em>Optional Local Notifications</em> (<code>UNUserNotificationCenter</code>): Used solely for on-device renewal and free-trial Kill Switch reminders if enabled.</li>
+            </ul>
           </li>
-          <li>
-            <strong>Local Family Temple / Archana Card:</strong> Any family names, Gotra, Nakshatra,
-            Pada, or Rashi notes you save for temple archana are stored strictly on-device
-            (SwiftData on iOS; Room on Android) and leave your phone only when you explicitly tap
-            Share or Copy.
-          </li>
-          <li><strong>Purchases:</strong> Free on Android; optional one-time Lifetime Pro unlock on iOS handled by Apple via StoreKit 2.</li>
-          <li><strong>Content note:</strong> Contains strictly solar timekeeping, cultural festival/dietary reference, and philosophical study—no astrology, rashifal, or fortune-telling.</li>
+          <li><strong>Purchases:</strong> Free download (up to 5 active bills/subscriptions) with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.subzero.pro</code>) and optional indie tips handled by Apple StoreKit 2.</li>
+          <li><strong>Disclaimer:</strong> Personal offline bill &amp; subscription organizer only—not a bank, payment processor, UPI mandate manager, or financial/investment advisor. Cancel renewals directly with your provider or bank.</li>
+        </ul>
+
+        <h3>RoleFit (iOS &mdash; <code>com.cmanikandan.rolefit</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Zero background permissions. Optional resume PDF/text import uses the native iOS Files document picker with security-scoped access only for the file you select.</li>
+          <li><strong>100% On-Device AI Processing (Apple Foundation Models):</strong> Resume parsing, ATS keyword matching, and optional iOS 26+ Apple Intelligence bullet/summary tailoring run <strong>exclusively on-device</strong> via Apple&rsquo;s <code>FoundationModels</code> framework. Your resume, job descriptions, and career history are <strong>never</strong> uploaded to any third-party AI service, cloud LLM, or developer server.</li>
+          <li><strong>Storage:</strong> Local SwiftData vault excluded from iCloud backups (<code>isExcludedFromBackup</code>).</li>
+          <li><strong>Purchases:</strong> Free download with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.rolefit.pro</code>) handled by Apple StoreKit 2.</li>
+          <li><strong>Disclaimer:</strong> Personal career preparation tool only—does not guarantee job interviews or hiring outcomes.</li>
+        </ul>
+
+        <h3>NestLedger (iOS &amp; Android &mdash; <code>com.cmanikandan.nestledger</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Optional biometric privacy lock via Face ID / Touch ID (<code>NSFaceIDUsageDescription</code> on iOS) with device passcode fallback, plus optional local notifications (<code>UNUserNotificationCenter</code>) for 30-day and 7-day maturity reminders.</li>
+          <li><strong>Sensitive Vault &amp; Emergency Dossier PDF:</strong> All safe-asset records (FDs, PPF, SCSS, policies, nominee labels) stay strictly on-device in local storage excluded from cloud backups. Printable A4 Emergency Nominee Dossier PDFs and family summaries are generated locally and shared only when you explicitly invoke the native share sheet.</li>
+          <li><strong>Purchases:</strong> Free download with optional one-time Family Pro unlock (<code>com.cmanikandan.nestledger.pro</code>) handled by Apple StoreKit 2.</li>
+          <li><strong>Disclaimer:</strong> Personal offline family organizer and educational calculator only—not a bank, wealth advisor, fiduciary, tax consultant, or legal service. Verify rates, TDS rules, and nominee filings directly with your financial institution or qualified advisor.</li>
+        </ul>
+
+        <h3>ByteWise (iOS &amp; Android &mdash; <code>com.cmanikandan.bytewise</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Optional local notification permission solely if you enable daily learning reminders. Zero location, camera, microphone, or contacts permissions.</li>
+          <li><strong>Simulated Scam Scenarios:</strong> All interactive scam-spotting mockups are 100% offline educational simulations with non-functional, fictitious examples; they never open external phishing links or collect user input.</li>
+          <li><strong>Purchases:</strong> Free download with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.bytewise.pro</code>) handled by Apple StoreKit 2.</li>
+          <li><strong>Disclaimer:</strong> Educational cyber-safety and practical AI literacy content only—not legal, law-enforcement, or financial advice.</li>
+        </ul>
+
+        <h3>Raid! (iOS &amp; Android &mdash; <code>com.cmanikandan.raid</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Zero device permissions required. Zero network calls, zero ads, zero behavioral tracking, and zero real-money wagering or loot boxes.</li>
+          <li><strong>Child-Safe Offline Architecture:</strong> Because Raid! collects zero personal data, shows zero ads, and includes zero third-party SDKs, players of all ages (including under-18 players under India&rsquo;s DPDP Rule 10) can play completely offline with zero data collection.</li>
+          <li><strong>Purchases:</strong> Free download with optional one-time Pro Pack unlock (<code>com.cmanikandan.raid.pro</code>) handled by Apple StoreKit 2.</li>
+        </ul>
+
+        <h3>YearPact (iOS &mdash; <code>com.cmanikandan.yearpact</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Optional local notification permission (<code>UNUserNotificationCenter</code>) for check-in, weekly review, and comeback nudges; optional Face ID / Touch ID lock (<code>NSFaceIDUsageDescription</code>) with device passcode fallback.</li>
+          <li><strong>100% On-Device Optional Caption Polish:</strong> Optional iOS 26+ Apple Intelligence caption polishing runs strictly on-device via Apple <code>FoundationModels</code> with a built-in Privacy Redaction Shield that strips monetary amounts and sensitive metrics. Zero data is sent to any third-party AI or external server.</li>
+          <li><strong>Local Backups &amp; Share Cards:</strong> JSON backups, CSV exports, and PNG Boast Cards are generated locally and leave your phone only when you explicitly use the iOS Share Sheet.</li>
+          <li><strong>Purchases:</strong> Free download (up to 3 active resolutions) with optional one-time Lifetime Pro unlock (<code>com.cmanikandan.yearpact.pro</code>) and optional indie tips handled by Apple StoreKit 2.</li>
+          <li><strong>Disclaimer:</strong> Personal offline habit and resolution notebook only—not medical, dermatological, financial, tax, or investment advice.</li>
+        </ul>
+
+        <h3>Kowdi (Android &mdash; <code>com.cmanikandan.kowdi</code>)</h3>
+        <ul>
+          <li><strong>Permissions:</strong> Zero device permissions required. 100% offline traditional board game with zero ads, zero tracking, and zero data collection.</li>
         </ul>
       </section>
 
@@ -174,8 +203,9 @@
         <ul>
           <li>
             <strong>User-initiated sharing:</strong> When you tap a Share or Export button (such as
-            sharing a summary card, WhatsApp message, or 30-day PDF report), your device&rsquo;s native
-            share sheet sends the file only to the app or contact you explicitly choose.
+            sharing a summary card, CSV spreadsheet, JSON backup, or PDF dossier), your
+            device&rsquo;s native share sheet sends the file only to the app or contact you
+            explicitly choose.
           </li>
           <li>
             <strong>Deleting your data:</strong> Because all data lives locally on your device, you
@@ -190,7 +220,8 @@
         <p>
           Because our apps collect zero personal data, display zero ads, and perform zero behavioral
           tracking, no personal information from children or adults is gathered or processed on any
-          server.
+          server—fully consistent with India&rsquo;s DPDP Act, 2023 &amp; DPDP Rules, 2025 (Rule 10)
+          and COPPA/GDPR-K principles.
         </p>
       </section>
 
